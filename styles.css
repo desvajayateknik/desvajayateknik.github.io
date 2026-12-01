@@ -28,7 +28,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #e9935d; outline-offs
 .header-inner, .site-nav, .brand, .hero-actions, .trust-inner, .card-topline, .footer-inner { display: flex; align-items: center; }
 .header-inner { min-height: 78px; justify-content: space-between; }
 .brand { gap: 11px; }
-.brand-mark { display: grid; width: 39px; height: 39px; place-items: center; border-radius: 12px; background: var(--green); color: var(--lime); font-family: var(--heading); font-size: 14px; font-weight: 800; letter-spacing: -.05em; }
+.brand-mark { display: grid; width: 39px; height: 39px; place-items: center; border-radius: 12px; background: var(--green); color: var(--lime); font-family: var(--heading); font-size: 11px; font-weight: 800; letter-spacing: -.05em; }
 .brand-name { font-family: var(--heading); font-size: 14px; font-weight: 800; line-height: 1.25; }
 .brand-caption { display: block; margin-top: 3px; color: var(--muted); font-family: var(--body); font-size: 10px; font-weight: 500; letter-spacing: .04em; }
 .site-nav { gap: 35px; color: #536057; font-size: 13px; font-weight: 600; }
